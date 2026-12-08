@@ -1,11 +1,13 @@
-
+git add base_external/package/aesd-assignments/aesd-assignments.mk
+git commit -m "Update aesd-assignments to fixed init script"
+git push
 ##############################################################
 #
 # AESD-ASSIGNMENTS
 #
 ##############################################################
 
-AESD_ASSIGNMENTS_VERSION = b69a53246a6965dcf7aa15c9f203c9e42c622ea1
+AESD_ASSIGNMENTS_VERSION = 0471fe386bb80b72ca92ad8aa98b57cf176586e3
 # Note: Be sure to reference the *ssh* repository URL here (not https) to work properly
 # with ssh keys and the automated build/test system.
 AESD_ASSIGNMENTS_SITE = git@github.com:dasa5047/aeld-assignment-3-and-later.git
