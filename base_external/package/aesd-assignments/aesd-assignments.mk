@@ -1,6 +1,3 @@
-git add base_external/package/aesd-assignments/aesd-assignments.mk
-git commit -m "Update aesd-assignments to fixed init script"
-git push
 ##############################################################
 #
 # AESD-ASSIGNMENTS
